@@ -1,4 +1,12 @@
-# Setup
+# Mac Setup
+
+- Get 64-bit version (Intel/64bit) of Pure Data https://puredata.info/downloads/pure-data
+- Extract `pd-0.48-1.mac.tar.gz`
+- Copy app to Applications folder
+- When run first time, it creates a folder in users: `/Users/ugur/Documents/Pd` and `externals` folder under it, for user patches and externals
+
+
+# Windows Setup
 
 ## Install C Compiler, MinGW
 
@@ -45,6 +53,8 @@ Use external
   - Observe `Hello world !!` in Pd console
 - Connect a bang to it
 - Bang, bang. Viola!
+
+---
 
 # Python
 
@@ -106,6 +116,8 @@ returns -> `Today is Wed Mar 28 02:47:18 2018`
 
 - Start MingGW-64 console: `C:\mingw-w64\mingw-w64.bat`
   - Now `mingw32-make` is globally available
+
+---
 
 # Python in PD
 
